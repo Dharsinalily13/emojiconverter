@@ -1,0 +1,37 @@
+/* Reset & body */
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { background-color:#1a1a1a; color:#eee; line-height:1.6; }
+
+/* Navbar */
+.navbar { display:flex; justify-content:space-between; align-items:center; padding:1rem 2rem; position:sticky; top:0; background:#111; z-index:1000; }
+.navbar .logo { font-size:1.5rem; font-weight:bold; }
+.nav-links { list-style:none; display:flex; gap:1rem; }
+.nav-links li a { text-decoration:none; color:#eee; transition:0.3s; }
+.nav-links li a:hover { color:#6c63ff; }
+
+/* Hero */
+.hero { text-align:center; padding:5rem 2rem; }
+.hero h1 { font-size:2.5rem; margin-bottom:1rem; animation:fadeInDown 1s; }
+.hero p { font-size:1.2rem; margin-bottom:2rem; animation:fadeIn 1s; }
+.btn { background:#6c63ff; color:#fff; padding:0.8rem 1.5rem; border:none; border-radius:5px; cursor:pointer; text-decoration:none; transition:0.3s; }
+.btn:hover { background:#5751d9; }
+
+/* Features & Sections */
+.features { display:flex; justify-content:space-around; padding:3rem 2rem; }
+.feature { text-align:center; width:30%; background:#222; padding:1rem; border-radius:10px; transition:0.3s; }
+.feature:hover { background:#333; transform:translateY(-5px); }
+
+/* Converter */
+.converter { max-width:600px; margin:2rem auto; background:#222; padding:2rem; border-radius:10px; animation:fadeInUp 1s; }
+.converter input, .converter textarea { width:100%; padding:0.8rem; margin:0.5rem 0 1rem 0; border-radius:5px; border:none; outline:none; }
+.buttons { display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; }
+.buttons button { flex:1; padding:0.6rem; background:#6c63ff; border:none; border-radius:5px; cursor:pointer; transition:0.3s; }
+.buttons button:hover { background:#5751d9; }
+
+/* Footer */
+footer { text-align:center; padding:1rem; background:#111; margin-top:2rem; font-size:0.9rem; }
+
+/* Animations */
+@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+@keyframes fadeInDown { from {opacity:0; transform:translateY(-20px);} to {opacity:1; transform:translateY(0);} }
+@keyframes fadeInUp { from {opacity:0; transform:translateY(20px);} to {opacity:1; transform:translateY(0);} }

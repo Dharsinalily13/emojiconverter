@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How It Works - EmojiSecure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🔒 EmojiSecure</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="convert.html">Convert</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <section class="how-it-works">
+        <h1>How It Works</h1>
+        <ol>
+            <li>Enter the text you want to secure.</li>
+            <li>Set a password (only you know this).</li>
+            <li>Click "Convert" to transform text into emoji.</li>
+            <li>To decode, enter the emoji and the correct password.</li>
+            <li>Only correct passwords can decrypt the text.</li>
+        </ol>
+        <a href="convert.html" class="btn">Go to Convert Tool</a>
+    </section>
+
+    <footer>
+        <p>© 2026 EmojiSecure | Privacy-focused emoji converter</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

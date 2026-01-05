@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert Tool - EmojiSecure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🔒 EmojiSecure</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="convert.html">Convert</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <section class="converter">
+        <h1>Text ↔ Emoji Converter</h1>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter your password">
+
+        <label for="input-text">Input Text / Emoji:</label>
+        <textarea id="input-text" rows="5" placeholder="Type here..."></textarea>
+
+        <div class="buttons">
+            <button onclick="convertToEmoji()">Text → Emoji</button>
+            <button onclick="convertToText()">Emoji → Text</button>
+            <button onclick="copyText()">Copy</button>
+            <button onclick="clearText()">Clear</button>
+        </div>
+
+        <label for="output-text">Output:</label>
+        <textarea id="output-text" rows="5" readonly placeholder="Result will appear here..."></textarea>
+    </section>
+
+    <footer>
+        <p>© 2026 EmojiSecure | Privacy-focused emoji converter</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
